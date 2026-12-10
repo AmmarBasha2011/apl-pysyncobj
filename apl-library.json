@@ -3,7 +3,7 @@
  "package": "pysyncobj",
  "version": "1.0.0",
  "title": "مكتبة pysyncobj للغة APL",
- "description": "مكتبة pysyncobj للغة APL. كلمات عربية للغة APL تلف حزمة pysyncobj.",
+ "description": "تكرار الكائنات بين الخوادم بأسماء عربية: الإجماع والنسخ والتشفير.",
  "entry": "pysyncobj_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
