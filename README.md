@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pysyncobj للغة APL
 
 مكتبة pysyncobj للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pysyncobj`.
